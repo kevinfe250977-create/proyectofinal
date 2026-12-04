@@ -1,0 +1,40 @@
+# Dependencias locales
+/vendor
+/node_modules
+
+# Archivos compilados localmente
+/public/build
+/public/hot
+/public/storage
+
+# Caché, sesiones y logs de Laravel
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/views/.gitignore
+!/storage/logs/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Control de versiones e IDEs
+.git
+.gitignore
+.github
+.vscode
+.idea
+
+# Docker y pruebas
+Dockerfile
+.dockerignore
+docker-compose*.yml
+/tests
+.phpunit.result.cache
